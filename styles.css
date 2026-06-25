@@ -1,0 +1,71 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background-color: #0b0f19;
+color: #ffffff;
+font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+
+.profile-card {
+text-align: center;
+padding: 20px;
+}
+
+.profile-img {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+border: 3px solid #38bdf8;
+margin-bottom: 15px;
+object-fit: cover;
+}
+
+.Profile-info .Name {
+font-size: 2.2rem;
+font-weight: 700;
+letter-spacing: 1px;
+margin-bottom: 8px;
+}
+
+.Profile-info .tagline{
+    color: #38bdf8;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+.Profile-info .sub-text {
+color: #8892b0;
+font-size: 0.95rem;
+font-style: italic;
+margin-bottom: 30px;
+}
+
+.btn-contact{
+display: inline-block;
+text-decoration: none;
+background-color: #00a884;
+color: #ffffff;
+font-weight: bold;
+padding: 12px 28px;
+border-radius: 5px;
+letter-spacing: 1px;
+transition: background 0.3 ease, transform 0.2 ease;
+}
+
+.btn-contact:hover{
+background-color: #00c99e;
+transform: scale(1.05);
+}
+
+
+
