@@ -1,6 +1,6 @@
 # 🥷 Mi Portafolio Personal
 
-Bienvenido a mi primera tarjeta de presentación digital. Este repositorio contiene el código de mi portafolio web interactivo, diseñado para proyectar mi perfil como futuro Ingeniero de Software.
+Bienvenidos a mi primera tarjeta de presentación digital hecha por mi. Este repositorio contiene el código de mi portafolio web interactivo, diseñado para proyectar mi perfil como futuro Ingeniero de Software.
 
 _"Read my code..... we are not the same."_
 
